@@ -26,7 +26,7 @@ L'usuari, a l'entrar, podrà iniciar una nova partida, canviar paràmetres d'aud
 
 - En el menú de la tenda, l'usuari podrà comprar hortalisses per afegir-les al seu inventari. Es mostrarà el seu inventari juntament amb les hortalisses disponibles amb el seu preu. Com hem dit abans, la moneda del joc serà la puntuació que es vagi acomulant a les partides que s'han jugat. Es podrà tenir de 0 a més hortalisses de cada tipus, tenint-ne una amb disponibilitat infinita i gratuïta (la que sigui més feble en característiques de "destrucció"). 
 
-Durant la partida, l'usuari podrà visualitzar el seu inventari, però no podrà comprar hortalisses. És un joc per torns, per tant, mentre el contrincant actua, l'usuari no podrà fer cap de les accions. Cada torn disposarà de 30 segons per seleccionar el personatge que realitzarà l'acció, moure'l i fer-lo disparar. Un cop el jugador hagi disparat, es canviarà de torn encara que quedi temps. Si durant aquests 30 segons, l'usuari no ha disparat, hi haurà canvi de torn. El joc acabarà quan un jugador hagi liquidat tots els animals del seu contrincant. 
+Durant la partida, l'usuari podrà visualitzar el seu inventari, però no podrà comprar hortalisses. És un joc per torns, per tant, mentre el contrincant actua, l'usuari no podrà fer cap de les accions que ara descriurem. Cada torn disposarà de 30 segons per seleccionar el personatge i realitzar una d'aquestes dues accions: moure's o disparar. Un cop el jugador hagi disparat, es canviarà de torn encara que quedi temps. Si durant aquests 30 segons, l'usuari no ha disparat, hi haurà canvi de torn. Durant el torn que actua el contrincant, el jugador podrà visualitzar l'inventari per poder preparar la següent estratègia. El joc acabarà quan un jugador hagi liquidat tots els animals del seu contrincant. 
 
 Cada personatge disposarà de característiques que els diferenciaran entre ells. Tenim pensat començar amb un sol personatge, però amb la idea d'afegir-ne més ben aviat.
 
@@ -35,7 +35,7 @@ Personatges i característiques:
 - Talp: 
     Força de llançament: 10
     Vida: 40
-    Armadura: 20
+    Armadura: 10
 
 Hortalisses i característiques
 
@@ -60,11 +60,19 @@ Hortalisses i característiques
     Radi d'acció: 5
 
 - Pebrot:
-    Pes: 3
+    Pes: 2
     Mal: 2
     Radi d'acció: 5
 
 Quan s'acabi la partida, apareixarà una pantalla amb el missatge de victòria o derrota i la puntuació obtinguda a la partida. Hi haurà un botó per anar a la pantalla principal, un altre per anar a la tenda i un tercer per tornar a jugar, que portarà a l'usuari a la pantalla per seleccionar el camp de joc de la següent partida, tal com ho fa el botó de nova partida de la pantalla principal. 
+
+## Animacions
+
+Els personatges, el talp i els altres animals que dissenyarem, tindran un esquelet dissenyat amb Blender perquè puguin ser fàcilment animants des de Unity. Tindrà dues postures principals: la de disparar (primera foto) i la de caminar o desplaçar-se (segona foto). Hi haurà una transició entre les dues postures. 
+
+Les hortalisses no tindran cap mena d'animació pròpia; tant sols, durant el llençament, tindran una rotació sobre el pla de la pantalla. 
+
+(TODO explosions / destrucció del terreny)
 
 ## Esbossos de diferents elements
 
