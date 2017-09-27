@@ -33,12 +33,38 @@ Cada personatge disposarà de característiques que els diferenciaran entre ells
 Personatges i característiques:
 
 - Talp: 
-    Força de llançament: 
-    Vida:
-    Armadura:
+    Força de llançament: 10
+    Vida: 40
+    Armadura: 20
 
+Hortalisses i característiques
 
+- Tomàquet:
+    Pes: 10
+    Mal: 2
+    Radi d'acció: 2 
 
+- Pastanaga:
+    Pes: 7
+    Mal: 3
+    Radi d'acció: 1
+
+- Ceba:
+    Pes: 9
+    Mal: 6
+    Radi d'acció: 4
+
+- Albergínia:
+    Pes: 3
+    Mal: 3
+    Radi d'acció: 5
+
+- Pebrot:
+    Pes: 3
+    Mal: 2
+    Radi d'acció: 5
+
+Quan s'acabi la partida, apareixarà una pantalla amb el missatge de victòria o derrota i la puntuació obtinguda a la partida. Hi haurà un botó per anar a la pantalla principal, un altre per anar a la tenda i un tercer per tornar a jugar, que portarà a l'usuari a la pantalla per seleccionar el camp de joc de la següent partida, tal com ho fa el botó de nova partida de la pantalla principal. 
 
 ## Esbossos de diferents elements
 
