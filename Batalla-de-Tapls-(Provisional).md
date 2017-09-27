@@ -16,6 +16,30 @@ Els personatges tenen una quantitat de vida prefixada. El fet que una hortalissa
 
 Les hortalisses i els diferents animals seran modelats en Blender. En el cas dels animals, se'ls afegirà un esquelet perquè pugui ser fàcilment animat des de Unity. El fons de la partida serà dissenyat usant Photoshop amb la possibilitat d'afegir elements creats amb Blender.
 
+## Característiques de joc
+
+L'usuari, a l'entrar, podrà iniciar una nova partida, canviar paràmetres d'audio (i vídeo) i obrir la tenda per comprar hortalisses. 
+
+- En el menú d'iniciar partida, es podrà seleccionar el mapa. Un cop seleccionat el mapa, es donarà l'opció de seleccionar el personatge (o llista de personatges) per formar l'equip d'atac. Inicialment, serà un joc 1 contra 1, però es dissenyarà internament perquè ben aviat es permeti jugar n contra n animals. 
+
+- En el menú de canvi de paràmetres, es podrà, en principi, tancar l'audio del joc i activar o desactivar la música de fons. 
+
+- En el menú de la tenda, l'usuari podrà comprar hortalisses per afegir-les al seu inventari. Es mostrarà el seu inventari juntament amb les hortalisses disponibles amb el seu preu. Com hem dit abans, la moneda del joc serà la puntuació que es vagi acomulant a les partides que s'han jugat. Es podrà tenir de 0 a més hortalisses de cada tipus, tenint-ne una amb disponibilitat infinita i gratuïta (la que sigui més feble en característiques de "destrucció"). 
+
+Durant la partida, l'usuari podrà visualitzar el seu inventari, però no podrà comprar hortalisses. És un joc per torns, per tant, mentre el contrincant actua, l'usuari no podrà fer cap de les accions. Cada torn disposarà de 30 segons per seleccionar el personatge que realitzarà l'acció, moure'l i fer-lo disparar. Un cop el jugador hagi disparat, es canviarà de torn encara que quedi temps. Si durant aquests 30 segons, l'usuari no ha disparat, hi haurà canvi de torn. El joc acabarà quan un jugador hagi liquidat tots els animals del seu contrincant. 
+
+Cada personatge disposarà de característiques que els diferenciaran entre ells. Tenim pensat començar amb un sol personatge, però amb la idea d'afegir-ne més ben aviat.
+
+Personatges i característiques:
+
+- Talp: 
+    Força de llançament: 
+    Vida:
+    Armadura:
+
+
+
+
 ## Esbossos de diferents elements
 
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/IMG_20170924_200712.jpg)
