@@ -24,6 +24,16 @@ S'inicialitza un temporitzador a 30 segons (quantitat variable a definir quan ha
 
 ### Ronda
 
+Quan comença la partida, s'escull aleatòriament quin serà el jugador que actuarà primer. 
+
+Quan comença la ronda, se selecciona, també aleatòriament, un animal del jugador que ha de començar a dispara. Aquest animal realitza el seu torn, que ja hem comentat més amunt. Seguidament, se selecciona aleatòriament un animal de l'altre jugador i realitza el seu torn. Després, aquesta dinàmica segueix, però tenint en compte que dos animals del mateix jugador no jugaran més d'una vegada, és a dir, que sempre se selecciona un animal entre els animals que no han actuat en l'actual ronda. 
+
+Aquesta dinàmica segueix fins que el personatge amb menys animals al terreny de joc els ha fet actuar a tots, és a dir, si el jugador 1 en té 3 i el 2, en té 2, aquesta ronda tindrà 4 torns: dos pel jugador 1 i dos pel jugador 2. En el cas que durant aquest temps, el jugador 2 perd un animal, el jugador 1 continuarà tenint 2 torns i el jugador 1, 1. Quan es comenci una nova ronda, s'igualaran els torns i llavors el jugador 1 només en tindrà 1, de torn. 
+
+Acaba ara la ronda. Cau algun objecte del cel (extres pels personatges) o passa quelcom que pot perjudicar als dos equips, el que hem anomenat com un "desastre natural". 
+
+Comença ara la següent ronda. Els jugadors podran moure estratègicament els seus animals per "agafar" els objectes que han caigut del cel. El primer que el toqui, es queda la millora. Començarà el jugador que no ha començat l'anterior ronda, és a dir, que els jugadors comencen de manera alternada cadascuna de les rondes, triant aleatòriament qui comença la primera. 
+
 ## Disseny dels elements del joc
 
 Les hortalisses i els diferents animals seran modelats en Blender. En el cas dels animals, se'ls afegirà un esquelet perquè pugui ser fàcilment animat des de Unity. El fons de la partida serà dissenyat usant Photoshop amb la possibilitat d'afegir elements creats amb Blender.
