@@ -102,8 +102,6 @@ Els personatges, el talp i els altres animals que dissenyarem, tindran un esquel
 
 Les hortalisses no tindran cap mena d'animació pròpia; tant sols, durant el llençament, tindran una rotació sobre el pla de la pantalla. 
 
-(TODO explosions / destrucció del terreny)
-
 ## Esbossos de diferents elements
 
 ![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/IMG_20170924_200712.jpg)
