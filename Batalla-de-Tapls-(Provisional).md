@@ -7,11 +7,13 @@ Els principals atacs dels animals no és altra cosa que hortalisses de l'hort, c
 
 La idea bàsica del joc és la mateixa que en el joc del Worms, on els personatges d'un equip llancen objectes amb la intenció de destruir l'equip contrari. Aquests personatges seran animals de l'hort i els objectes que es llençaran entre ells seran hortalisses. 
 
-Així doncs es tracta d'un joc d'estratègia per torns de 2 jugadors. Cada jugador disposa de n animals (que poden ser repetits) on cada animal té unes característiques pròpies i unes de comunes. Disposa també d'un inventari d'hortalisses que es podrà anar omplint abans de cada partida mitjançant una tenda. La moneda del joc serà la puntuació obtinguda a cada partida. 
+Així doncs es tracta d'un joc d'estratègia per torns de 2 jugadors. Cada jugador disposa de n animals (que poden ser repetits) on cada animal té unes característiques pròpies i unes de comunes (mida, força de llançament, vida i armadura). Disposa també d'un inventari d'hortalisses que es podrà anar omplint abans de cada partida mitjançant una tenda. La moneda del joc serà la puntuació obtinguda a cada partida. 
 
 El mapa serà en 2 dimensions amb una possible ampliació a 2,5D. Els animals tindran un estil de llançament d'hortalisses semblant al d'Angry Birds, amb presència d'un possible vent i amb la destrucció del terreny. Hi ha la possibilitat que caiguin objectes del cel (bons i dolents) per tal de donar dinamisme al joc. 
 
-Els personatges tenen una quantitat de vida prefixada. El fet que una hortalissa toqui a un animal implica que perdrà una certa quantitat de vida. El personatge morirà quan no tingui més vida. Vam decidir que els animals aliats i el llançador poden prendre mal del propi equip, també. La distribució inicial dels animals (dels dos equips) dins el terreny (o mapa) serà aleatòria. 
+Els personatges tenen una quantitat de vida prefixada. El fet que una hortalissa toqui a un animal implica que perdrà una certa quantitat de vida. El personatge morirà quan no tingui més vida. Vam decidir que els animals aliats i el llançador poden prendre mal del propi equip, també. La distribució inicial dels animals (dels dos equips) dins el terreny (o mapa) serà aleatòria.
+
+L'**objectiu** del joc és eliminar tots els animals de l'altre equip. El primer que es quedi sense animals, perd. Com hem dit, com que els propis animals poden prendre mal, contemplarem la  possibilitat d'un empat. 
 
 ## Flux del joc
 
@@ -41,19 +43,22 @@ Comença ara la següent ronda. Els jugadors podran moure estratègicament els s
 
 Les hortalisses i els diferents animals seran modelats en Blender. En el cas dels animals, se'ls afegirà un esquelet perquè pugui ser fàcilment animat des de Unity. El fons de la partida serà dissenyat usant Photoshop amb la possibilitat d'afegir elements creats amb Blender.
 
-## Característiques de joc
+## Elements d'interacció
 
-L'usuari, a l'entrar, podrà iniciar una nova partida, canviar paràmetres d'audio (i vídeo) i obrir la tenda per comprar hortalisses. 
+Tindrem els ítems estàtics i els projectils.
 
-- En el menú d'iniciar partida, es podrà seleccionar el mapa. Un cop seleccionat el mapa, es donarà l'opció de seleccionar el personatge (o llista de personatges) per formar l'equip d'atac. Inicialment, serà un joc 1 contra 1, però es dissenyarà internament perquè ben aviat es permeti jugar n contra n animals. 
+### Ítems estàtics
 
-- En el menú de canvi de paràmetres, es podrà, en principi, tancar l'audio del joc i activar o desactivar la música de fons. 
+* Intangibles. Elements decoratius de fons, com poden ser arbres, núvols, etc. Podran moure's, però els jugadors no podran interactuar amb ells. 
 
-- En el menú de la tenda, l'usuari podrà comprar hortalisses per afegir-les al seu inventari. Es mostrarà el seu inventari juntament amb les hortalisses disponibles amb el seu preu. Com hem dit abans, la moneda del joc serà la puntuació que es vagi acomulant a les partides que s'han jugat. Es podrà tenir de 0 a més hortalisses de cada tipus, tenint-ne una amb disponibilitat infinita i gratuïta (la que sigui més feble en característiques de "destrucció"). 
+* Tangibles. Seran pedres, plataformes, parts del mapa, i elements.
 
-Durant la partida, l'usuari podrà visualitzar el seu inventari, però no podrà comprar hortalisses. És un joc per torns, per tant, mentre el contrincant actua, l'usuari no podrà fer cap de les accions que ara descriurem. Cada torn disposarà de 30 segons per seleccionar el personatge i realitzar una d'aquestes dues accions: moure's o disparar. Un cop el jugador hagi disparat, es canviarà de torn encara que quedi temps. Si durant aquests 30 segons, l'usuari no ha disparat, hi haurà canvi de torn. Durant el torn que actua el contrincant, el jugador podrà visualitzar l'inventari per poder preparar la següent estratègia. El joc acabarà quan un jugador hagi liquidat tots els animals del seu contrincant. 
+    * Obstacles: poden ser destruïts pels jugadors i poden impedir-ne el pas. 
+    * Elements: són objectes que ajuden als jugadors, per exemple, poden proporcionar un increment de vida o de munició, etc. No són afectats pels projectils que es disparin, però quan un personatge els trepitja, desapareixeran i proporcionaran la millora al qui l'hagi trepitjat. Poden aparèixer al final de cada ronda i tindran una massa pre-definida. 
 
-Cada personatge disposarà de característiques que els diferenciaran entre ells. Tenim pensat començar amb un sol personatge, però amb la idea d'afegir-ne més ben aviat.
+### Projectils
+
+Tindran aquestes característiques: velocitat, pes, mida, àrea d'afectació, mal i temps de detonació un cop ha tocat el terreny. Un dels projectils definits a l'inventari tindrà una munició infinita. Serà el projectil que menys mal (en general) faci. 
 
 Personatges i característiques:
 
