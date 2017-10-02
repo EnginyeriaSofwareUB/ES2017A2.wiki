@@ -5,12 +5,24 @@ Els principals atacs dels animals no és altra cosa que hortalisses de l'hort, c
 
 ## Aspectes Fonamentals
 
-La idea bàsica del joc és la mateixa que en el joc del Worms, on els personatges d'un equip llancen objectes amb la intenció de destruir a l'equip contrari.
-Així doncs es tracta d'un joc d'estratègia per torns de 2 jugadors. Cada jugador disposa de n animals (que poden ser repetits) on cada animal té unes característiques pròpies i unes de comunes. Disposa també d'un inventari d'hortalisses que es podrà anar omplint després de cada partida mitjançant una tenda. La moneda del joc serà la puntuació obtinguda a cada partida. 
+La idea bàsica del joc és la mateixa que en el joc del Worms, on els personatges d'un equip llancen objectes amb la intenció de destruir l'equip contrari. Aquests personatges seran animals de l'hort i els objectes que es llençaran entre ells seran hortalisses. 
+Així doncs es tracta d'un joc d'estratègia per torns de 2 jugadors. Cada jugador disposa de n animals (que poden ser repetits) on cada animal té unes característiques pròpies i unes de comunes. Disposa també d'un inventari d'hortalisses que es podrà anar omplint abans de cada partida mitjançant una tenda. La moneda del joc serà la puntuació obtinguda a cada partida. 
 
 El mapa serà en 2 dimensions. Els animals tindran un estil de llançament d'hortalisses semblant al d'Angry Birds, amb presència d'un possible vent i amb la destrucció del terreny. Hi ha la possibilitat que caiguin objectes del cel (bons i dolents) per tal de donar dinamisme al joc. 
 
-Els personatges tenen una quantitat de vida prefixada. El fet que una hortalissa toqui a un animal implica que perdrà una certa quantitat de vida. El personatge morirà quan no tingui més vida. Vam decidir que els animals aliats poden prendre mal del propi equip i el llançador, també. 
+Els personatges tenen una quantitat de vida prefixada. El fet que una hortalissa toqui a un animal implica que perdrà una certa quantitat de vida. El personatge morirà quan no tingui més vida. Vam decidir que els animals aliats i el llançador poden prendre mal del propi equip, també. La distribució inicial dels animals (dels dos equips) dins el terreny (o mapa) serà aleatòria. 
+
+## Flux del joc
+
+El jugador començarà picant "Play" i definirà el nombre d'animals que vol portar al camp de batalla. Llavors, en paral·lel, se seleccionaran els personatges que volen fer jugar: hi haurà dos cursors que seran controlables amb les tecles de fletxa i les tecles a,s,d,w. Segons els punts que tingui cada jugador, procediran a la compra d'hortalisses. Cal tenir en compte que, com direm després, el jugador pot visitar el seu inventari durant la partida, però no podrà afegir-hi munició. Seguidament, se seleccionarà el mapa que volen jugar i després començarà la partida. 
+
+El transcurs de la partida es dividirà en rondes i cada ronda tindrà diferents torns. Comencem definint un torn:
+
+### Torn
+
+S'inicialitza un temporitzador a 30 segons (quantitat variable a definir quan haguem fet les primeres proves). Durant aquest temps, el jugador pot realitzar una sèrie d'accions en un ordre concret: es pot moure i després, atacar disparant una hortalissa. Un cop ha disparat, s'acaba el torn encara que quedi temps disponible. Si el temporitzador s'acaba, el torn finalitza encara que el jugador no hagi llançat. Un cop el jugador ha disparat, podrà consultar el seu inventari per canviar l'hortalissa que llançarà al següent torn. Abans de disparà, també tindrà la possibilitat de consultar l'inventari. 
+
+### Ronda
 
 ## Disseny dels elements del joc
 
