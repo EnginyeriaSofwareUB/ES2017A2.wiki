@@ -7,7 +7,7 @@ Els principals atacs dels animals no és altra cosa que hortalisses de l'hort, c
 
 La idea bàsica del joc és la mateixa que en el joc del Worms, on els personatges d'un equip llancen objectes amb la intenció de destruir l'equip contrari. Aquests personatges seran animals de l'hort i els objectes que es llençaran entre ells seran hortalisses. 
 
-Així doncs es tracta d'un joc d'estratègia per torns de 2 jugadors. Cada jugador disposa de n animals (que poden ser repetits) on cada animal té unes característiques pròpies i unes de comunes (mida, força de llançament, vida i armadura). Disposa també d'un inventari d'hortalisses que es podrà anar omplint abans de cada partida mitjançant una tenda. La moneda del joc serà la puntuació obtinguda a cada partida. 
+Així doncs es tracta d'un joc d'estratègia per torns de 2 jugadors. Cada jugador disposa de n animals (que poden ser repetits) on cada animal té unes característiques pròpies i unes de comunes (mida, força de llançament i vida variable). Disposa també d'un inventari d'hortalisses que es podrà anar omplint abans de cada partida mitjançant una tenda. 
 
 El mapa serà en 2 dimensions amb una possible ampliació a 2,5D. Els animals tindran un estil de llançament d'hortalisses semblant al d'Angry Birds, amb presència d'un possible vent i amb la destrucció del terreny. Hi ha la possibilitat que caiguin objectes del cel (bons i dolents) per tal de donar dinamisme al joc. 
 
@@ -17,21 +17,21 @@ L'**objectiu** del joc és eliminar tots els animals de l'altre equip. El primer
 
 ## Flux del joc
 
-El jugador començarà picant "Play" i definirà el nombre d'animals que vol portar al camp de batalla (mínim 1 i màxim 6). Llavors, en paral·lel, se seleccionaran els personatges que volen fer jugar: hi haurà dos cursors que seran controlables amb les tecles de fletxa i les tecles a,s,d,w. Segons els punts que tingui cada jugador, procediran a la compra d'hortalisses. Cal tenir en compte que, com direm després, el jugador pot visitar el seu inventari durant la partida, però no podrà afegir-hi munició. Seguidament, se seleccionarà el mapa que volen jugar i després començarà la partida. 
+El jugador començarà picant "Play" i definirà el nombre d'animals que vol portar al camp de batalla (mínim 1 i màxim 6). Llavors, en paral·lel, se seleccionaran els personatges que volen fer jugar: hi haurà dos cursors que seran controlables amb les tecles de fletxa i les tecles a,s,d,w. Segons la quantitat de monedes que s'hagi establert durant la selecció del nombre de personatges, procediran a la compra d'hortalisses. Cal tenir en compte que, com direm després, el jugador pot visitar el seu inventari durant la partida, però no podrà afegir-hi munició. Seguidament, se seleccionarà el mapa que volen jugar i després començarà la partida. 
 
 El transcurs de la partida es dividirà en rondes i cada ronda tindrà diferents torns. El joc es podrà posar en pausa. 
 
 ### Torn
 
-S'inicialitza un temporitzador a 30 segons (quantitat variable a definir quan haguem fet les primeres proves). Durant aquest temps, el jugador pot realitzar una sèrie d'accions en un ordre concret: es pot moure i després, atacar disparant una hortalissa. Un cop ha disparat, s'acaba el torn encara que quedi temps disponible. Si el temporitzador s'acaba, el torn finalitza encara que el jugador no hagi llançat. Un cop el jugador ha disparat, podrà consultar el seu inventari per canviar l'hortalissa que llançarà al següent torn. Abans de disparà, també tindrà la possibilitat de consultar l'inventari. 
+S'inicialitza un temporitzador a 30 segons (quantitat variable a definir quan haguem fet les primeres proves). Durant aquest temps, el jugador pot realitzar una sèrie d'accions en un ordre concret: es pot moure i després, atacar disparant una hortalissa. La direcció del llançament serà en la direcció del ratolí, un estil similar al de l'Angry Birds. Un cop ha disparat, s'acaba el torn encara que quedi temps disponible. Si el temporitzador s'acaba, el torn finalitza encara que el jugador no hagi llançat. El jugador només podrà consultar el seu inventari (i canviar l'hortalissa a disparar) només durant el torn que ell actua; quan actua el contrincant, no podrà consultar l'inventari.  
 
-El primer jugador que es quedi sense animals al terreny de joc, perdrà. Es farà aquesta comprovació després de cadascun dels torns. 
+El primer jugador que es quedi sense animals al terreny de joc, perdrà. Es farà aquesta comprovació després de cadascun dels torns. Quan s'acabi la partida, apareixarà una pantalla amb el missatge de victòria o derrota. Hi haurà un botó per anar a la pantalla principal, un altre per anar a la tenda i un tercer per tornar a jugar, anàleg al botó de nova partida de la pantalla principal. 
 
 ### Ronda
 
 Quan comença la partida, s'escull aleatòriament quin serà el jugador que actuarà primer. 
 
-Quan comença la ronda, se selecciona, també aleatòriament, un animal del jugador que ha de començar a dispara. Aquest animal realitza el seu torn, que ja hem comentat més amunt. Seguidament, se selecciona aleatòriament un animal de l'altre jugador i realitza el seu torn. Després, aquesta dinàmica segueix, però tenint en compte que dos animals del mateix jugador no jugaran més d'una vegada, és a dir, que sempre se selecciona un animal entre els animals que no han actuat en l'actual ronda. 
+Quan comença la ronda, se selecciona, també aleatòriament, un animal del jugador que ha de començar a disparar. Aquest animal realitza el seu torn, que ja hem comentat més amunt. Seguidament, se selecciona aleatòriament un animal de l'altre jugador i realitza el seu torn. Després, aquesta dinàmica segueix, però tenint en compte que dos animals del mateix jugador no jugaran més d'una vegada, és a dir, que sempre se selecciona un animal entre els animals que no han actuat en l'actual ronda. 
 
 Aquesta dinàmica segueix fins que el personatge amb menys animals al terreny de joc els ha fet actuar a tots, és a dir, si el jugador 1 en té 3 i el 2, en té 2, aquesta ronda tindrà 4 torns: dos pel jugador 1 i dos pel jugador 2. En el cas que durant aquest temps, el jugador 2 perd un animal, el jugador 1 continuarà tenint 2 torns i el jugador 1, 1. Quan es comenci una nova ronda, s'igualaran els torns i llavors el jugador 1 només en tindrà 1, de torn. 
 
@@ -58,43 +58,11 @@ Tindrem els ítems estàtics i els projectils.
 
 ### Projectils
 
-Tindran aquestes característiques: velocitat, pes, mida, àrea d'afectació, mal i temps de detonació un cop ha tocat el terreny. Un dels projectils definits a l'inventari tindrà una munició infinita. Serà el projectil que menys mal (en general) faci. 
+Tindran aquestes característiques: velocitat, pes, mida, àrea d'afectació, mal i temps de detonació un cop ha tocat el terreny o bé des del llançament. Un dels projectils definits a l'inventari tindrà una munició infinita. Serà el projectil que menys mal (en general) faci. 
 
-Personatges i característiques:
 
-- Talp: 
-    Força de llançament: 10
-    Vida: 40
-    Armadura: 10
 
-Hortalisses i característiques
 
-- Tomàquet:
-    Pes: 10
-    Mal: 2
-    Radi d'acció: 2 
-
-- Pastanaga:
-    Pes: 7
-    Mal: 3
-    Radi d'acció: 1
-
-- Ceba:
-    Pes: 9
-    Mal: 6
-    Radi d'acció: 4
-
-- Albergínia:
-    Pes: 3
-    Mal: 3
-    Radi d'acció: 5
-
-- Pebrot:
-    Pes: 2
-    Mal: 2
-    Radi d'acció: 5
-
-Quan s'acabi la partida, apareixarà una pantalla amb el missatge de victòria o derrota i la puntuació obtinguda a la partida. Hi haurà un botó per anar a la pantalla principal, un altre per anar a la tenda i un tercer per tornar a jugar, que portarà a l'usuari a la pantalla per seleccionar el camp de joc de la següent partida, tal com ho fa el botó de nova partida de la pantalla principal. 
 
 ## Animacions
 
