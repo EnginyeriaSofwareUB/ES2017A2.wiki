@@ -1,5 +1,3 @@
-# Mole Battle
-  
 ## Introducció
 
 El joc es desenvolupa en una granja on els protagonistes principals són talps i altres animals de l'hort.
