@@ -1,3 +1,5 @@
+# Mole Battle
+  
 ## Introducció
 
 El joc es desenvolupa en una granja on els protagonistes principals són talps i altres animals de l'hort.
@@ -72,11 +74,11 @@ Les hortalisses no tindran cap mena d'animació pròpia; tant sols, durant el ll
 
 ## Esbossos de diferents elements
 
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/IMG_20170924_200712.jpg)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/IMG_20170924_200728.jpg)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/alberg%C3%ADnia_2.png)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/ceba.png)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/pastanaga.png)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/pebrot.png)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/hortalisses_png/tomaquet.png)
-![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/master/dissenys/paisatges/paisatge_test_1.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/IMG_20170924_200712.jpg)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/IMG_20170924_200728.jpg)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/alberg%C3%ADnia_2.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/ceba.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/pastanaga.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/pebrot.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/hortalisses_png/tomaquet.png)
+![](https://github.com/EnginyeriaSofwareUB/ES2017A2/blob/design/Design/Hortalisses/paisatges/paisatge_test_1.png)
