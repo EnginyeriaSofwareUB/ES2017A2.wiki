@@ -10,4 +10,4 @@
 * Scrum master: se encarga de hacer reuniones más a menudo
 * Scrum master: se encarga de revisar si las tareas se entregan a tiempo y controlar el seguimiento
 
-![](https://i.imgur.com/ib8L8rI.png)
+![](https://i.imgur.com/97V5V37.png)
