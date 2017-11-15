@@ -6,8 +6,8 @@
 * Buena actualización de kanban
 ### A mejorar:
 * Reuniones más cortas y más a menudo
+* Scrum Master debe asignarse menos horas de programación y más horas de revisión de tareas.
 ### Tascas:
-* Scrum master: se encarga de hacer reuniones más a menudo
-* Scrum master: se encarga de revisar si las tareas se entregan a tiempo y controlar el seguimiento
+* Se han completado las tareas con los objetivos marcados al inicio del sprint.
 
 ![](https://i.imgur.com/AJKmTtr.png)
