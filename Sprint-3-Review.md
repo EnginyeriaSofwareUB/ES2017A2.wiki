@@ -1,4 +1,4 @@
-### Cosas buenas:
+### Cosas bones:
 * Les tasques no s'han solapat
 * Gestió de tasques bona
 * Animacions han quedat bé
