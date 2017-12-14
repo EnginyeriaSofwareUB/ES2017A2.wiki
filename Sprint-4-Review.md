@@ -17,4 +17,4 @@
 * L'scrum màster: hauria de revisar els sprints passats per tenir una millor visió de les tasques que s'han realitzat fins ara. D'aquesta manera, pot saber més fàcilment quines tasques importants no estan fetes i prioritzar-les abans que les altres. 
 
 ## Burndown Chart
-![](https://imgur.com/YSXWuQS)
+![](https://i.imgur.com/YSXWuQS.png)
