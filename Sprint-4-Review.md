@@ -16,4 +16,6 @@
 * Per part de l'srcum master, revisar cadascuna de les tasques a fons abans de donar-la per bona i introduir sprint bugs si és necessari. 
 * L'scrum màster: hauria de revisar els sprints passats per tenir una millor visió de les tasques que s'han realitzat fins ara. D'aquesta manera, pot saber més fàcilment quines tasques importants no estan fetes i prioritzar-les abans que les altres. 
 
-##
+## Burndown Chart
+
+/Users/berenguer/Desktop/Screen Shot 2017-12-14 at 07.57.54.png
